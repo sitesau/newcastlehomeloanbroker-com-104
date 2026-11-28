@@ -1,0 +1,22 @@
+{
+  "wheel_id": 994,
+  "structure": "umbrella",
+  "slug": "newcastlehomeloanbroker-com-104",
+  "project": "mortgage-broker-newcastle-budget-tips-36b8ff1df4c2b9f550d161eee",
+  "parent_t1_ref": "newcastlehomeloanbroker-com-151",
+  "node_role": "feeder",
+  "money_target": "newcastlehomeloanbroker.com.au",
+  "primary_kw": "mortgage broker newcastle budget tips",
+  "intended_url": "https://aumedia.neocities.org/mortgage-broker-newcastle-budget-tips-36b8ff1df4c2b9f550d161eee/",
+  "tier": "T2",
+  "writeback_nonce": "67693563527fc405",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/newcastlehomeloanbroker-com-151/",
+      "anchor": "mortgage broker newcastle local options compared",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "exact"
+    }
+  ]
+}
